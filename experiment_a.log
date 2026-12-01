@@ -1,0 +1,16 @@
+2026-11-30T00:16:40+00:00 ALEXCONVENANT sshd[1111]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.20.160.1  user=sshtest
+2026-11-30T00:16:42+00:00 ALEXCONVENANT sshd[1111]: Failed password for sshtest from 172.20.160.1 port 50899 ssh2
+2026-11-30T00:16:53+00:00 ALEXCONVENANT sshd[1111]: Accepted password for sshtest from 172.20.160.1 port 50899 ssh2
+2026-11-30T00:16:53+00:00 ALEXCONVENANT sshd[1111]: pam_unix(sshd:session): session opened for user sshtest(uid=1001) by sshtest(uid=0)
+2026-11-30T00:18:05+00:00 ALEXCONVENANT sshd[1234]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.20.160.1  user=sshtest
+2026-11-30T00:18:06+00:00 ALEXCONVENANT sshd[1234]: Failed password for sshtest from 172.20.160.1 port 65440 ssh2
+2026-11-30T00:18:23+00:00 ALEXCONVENANT sshd[1234]: Failed password for sshtest from 172.20.160.1 port 65440 ssh2
+2026-11-30T00:18:29+00:00 ALEXCONVENANT sshd[1234]: Failed password for sshtest from 172.20.160.1 port 65440 ssh2
+2026-11-30T00:18:30+00:00 ALEXCONVENANT sshd[1234]: Connection closed by authenticating user sshtest 172.20.160.1 port 65440 [preauth]
+2026-11-30T00:18:30+00:00 ALEXCONVENANT sshd[1234]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.20.160.1  user=sshtest
+2026-11-30T00:19:49+00:00 ALEXCONVENANT sshd[1252]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.20.160.1  user=sshtest
+2026-11-30T00:19:51+00:00 ALEXCONVENANT sshd[1252]: Failed password for sshtest from 172.20.160.1 port 63773 ssh2
+2026-11-30T00:20:00+00:00 ALEXCONVENANT sshd[1252]: Failed password for sshtest from 172.20.160.1 port 63773 ssh2
+2026-11-30T00:20:08+00:00 ALEXCONVENANT sshd[1252]: Failed password for sshtest from 172.20.160.1 port 63773 ssh2
+2026-11-30T00:20:08+00:00 ALEXCONVENANT sshd[1252]: Connection closed by authenticating user sshtest 172.20.160.1 port 63773 [preauth]
+2026-11-30T00:20:08+00:00 ALEXCONVENANT sshd[1252]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.20.160.1  user=sshtest

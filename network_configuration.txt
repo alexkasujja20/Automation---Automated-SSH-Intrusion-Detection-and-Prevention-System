@@ -1,0 +1,9 @@
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             172.20.163.114/20 fe80::215:5dff:fe2a:1d8e/64 
+veth-server@if3  UP             10.200.1.1/24 fe80::a070:28ff:fea6:c3ce/64 
+default via 172.20.160.1 dev eth0 proto kernel 
+10.200.1.0/24 dev veth-server proto kernel scope link src 10.200.1.1 
+172.20.160.0/20 dev eth0 proto kernel scope link src 172.20.163.114 
+ssh-lab (id: 0)
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+veth-client@if4  UP             10.200.1.2/24 fe80::9895:29ff:fea6:3f82/64 

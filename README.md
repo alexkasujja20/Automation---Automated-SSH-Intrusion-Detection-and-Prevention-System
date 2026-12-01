@@ -1,4 +1,4 @@
-# Automation---Automated-SSH-Intrusion-Detection-and-Prevention-System# Automated SSH Intrusion Detection and Prevention System
+# Automated SSH Intrusion Detection and Prevention System
 
 ## Project Overview
 

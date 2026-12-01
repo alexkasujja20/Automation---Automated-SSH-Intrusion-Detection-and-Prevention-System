@@ -1,0 +1,30 @@
+=======================================================
+SSH SECURITY SYSTEM - PERFORMANCE EVALUATION
+=======================================================
+
+Experiment A1
+Threshold: 5
+Window: 60 seconds
+Failed attempts: 7
+Alerts: 0
+
+Experiment A2
+Threshold: 5
+Window: 300 seconds
+Failed attempts: 7
+Alerts: 1
+
+Experiment C Batch
+Threshold: 5
+Window: 60 seconds
+Failed attempts: 5
+Alerts: 1
+
+Experiment C Real-Time
+Alerts generated: 1
+Average latency: 0.420162 seconds
+Minimum latency: 0.420162 seconds
+Maximum latency: 0.420162 seconds
+
+[+] Performance report saved.
+[+] Graphs generated successfully.

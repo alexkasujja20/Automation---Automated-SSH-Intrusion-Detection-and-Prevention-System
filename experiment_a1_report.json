@@ -1,0 +1,9 @@
+{
+    "threshold": 5,
+    "window_seconds": 60,
+    "total_failed_attempts": 7,
+    "attempts_by_ip": {
+        "172.20.160.1": 7
+    },
+    "alerts": []
+}

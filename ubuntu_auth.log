@@ -1,0 +1,4 @@
+2026-11-29T18:14:41+00:00 ALEXCONVENANT systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+2026-11-29T18:14:41+00:00 ALEXCONVENANT sshd[1823]: Server listening on 0.0.0.0 port 22.
+2026-11-29T18:14:41+00:00 ALEXCONVENANT sshd[1823]: Server listening on :: port 22.
+2026-11-29T18:14:41+00:00 ALEXCONVENANT systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
